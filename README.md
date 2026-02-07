@@ -47,7 +47,7 @@ uvicorn app:app --reload
 ```
 
 ## Requirements
-- Python 3.8+
+- Python 3.13+
 - See `requirements.txt` for dependencies
 
 ## Contributing
