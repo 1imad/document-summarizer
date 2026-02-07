@@ -43,7 +43,7 @@ utils/
 ## Usage
 Run the main application:
 ```bash
-python app.py
+uvicorn app:app --reload
 ```
 
 ## Requirements
